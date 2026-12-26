@@ -10,9 +10,9 @@ Program ini bukan aplikasi lengkap. Isinya adalah implementasi 8 class dari ranc
 |---|---|---|
 | Citra Zahra Dwidiarizqi | 20250140059 | Akun, Admin |
 | Sabrina Kayla Syifa | 20250140132 | Pengguna |
-| Aswarina Zalfa Bovalni | 20250140150 | Buku, Bacaan |
-| Fazilatun Nisa Muslimah | 20250140119 | AktivitasBaca, Main |
-| Nazypa Aisy Putri | 20250140138 | AsistenBaca, IRekomendasi |
+| Aswarina Zalfa Bovalni | 20250140150 | Bacaan |
+| Fazilatun Nisa Muslimah | 20250140119 | AktivitasBaca, AsistenBaca, IRekomendasi, Main |
+| Nazypa Aisy Putri | 20250140138 | Buku |
 
 ## Laporan
 
