@@ -14,6 +14,10 @@ Program ini bukan aplikasi lengkap. Isinya adalah implementasi 8 class dari ranc
 | Fazilatun Nisa Muslimah | 20250140119 | AktivitasBaca, Main |
 | Nazypa Aisy Putri | 20250140138 | AsistenBaca, IRekomendasi |
 
+## Laporan
+
+Laporan lengkap ada di folder `laporan/`, dalam format Word (.docx) dan PDF.
+
 ## Struktur folder
 
 ```
@@ -27,6 +31,8 @@ src/
   IRekomendasi.java   interface rekomendasi
   AsistenBaca.java    implementasi rekomendasi
   Main.java           skenario uji coba semua use case
+diagram/              class diagram dan use case diagram (Bab V)
+laporan/              laporan tugas kelompok (.docx dan .pdf)
 ```
 
 ## Cara menjalankan
