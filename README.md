@@ -16,7 +16,7 @@ Program ini bukan aplikasi lengkap. Isinya adalah implementasi 8 class dari ranc
 
 ## Laporan
 
-Laporan lengkap ada di folder `laporan/`, dalam format Word (.docx) dan PDF.
+Laporan lengkap ada di folder `laporan/` dalam format PDF.
 
 ## Struktur folder
 
@@ -32,7 +32,7 @@ src/
   AsistenBaca.java    implementasi rekomendasi
   Main.java           skenario uji coba semua use case
 diagram/              class diagram dan use case diagram (Bab V)
-laporan/              laporan tugas kelompok (.docx dan .pdf)
+laporan/              laporan tugas kelompok (PDF)
 ```
 
 ## Cara menjalankan
