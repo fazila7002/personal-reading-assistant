@@ -6,12 +6,12 @@ Program ini bukan aplikasi lengkap. Isinya adalah implementasi 8 class dari ranc
 
 ## Anggota kelompok
 
-| Nama | NIM | Class yang dikerjakan |
+| Nama | NIM | Bagian kode |
 |---|---|---|
-| Citra Zahra Dwidiarizqi | 20250140059 | Akun, Admin |
-| Sabrina Kayla Syifa | 20250140132 | Pengguna |
-| Aswarina Zalfa Bovalni | 20250140150 | Bacaan |
-| Fazilatun Nisa Muslimah | 20250140119 | AktivitasBaca, AsistenBaca, IRekomendasi, Main |
+| Citra Zahra Dwidiarizqi | 20250140059 | Akun, Admin, AktivitasBaca |
+| Sabrina Kayla Syifa | 20250140132 | Pengguna, AsistenBaca, IRekomendasi |
+| Aswarina Zalfa Bovalni | 20250140150 | Bacaan, Main |
+| Fazilatun Nisa Muslimah | 20250140119 | Diagram UML (Bab V), repository |
 | Nazypa Aisy Putri | 20250140138 | Buku |
 
 ## Laporan
