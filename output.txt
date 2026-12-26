@@ -1,0 +1,74 @@
+=== PERSONAL READING ASSISTANT ===
+
+[KF07] Login Admin
+  Login dengan password salah : false
+  Login dengan password benar : true
+Menu Admin (Admin):
+  1. Kelola data buku
+  2. Kelola data pengguna
+  3. Pantau aktivitas pengguna
+  4. Sesuaikan rekomendasi
+  5. Logout
+
+[KF01] Kelola Data Buku
+  Katalog (6 buku):
+    [B01] Laskar Pelangi, Andrea Hirata (Fiksi, 529 hlm)
+    [B02] Filosofi Teras, Henry Manampiring (Pengembangan Diri, 346 hlm)
+    [B03] Atomic Habits, James Clear (Pengembangan Diri, 352 hlm)
+    [B04] Clean Code, Robert C. Martin (Teknologi, 464 hlm)
+    [B05] Bumi Manusia, Pramoedya Ananta Toer (Fiksi, 535 hlm)
+    [B06] Buku Uji Coba, Tanpa Nama (Lainnya, 10 hlm)
+  Ubah B04 dengan halaman 0 ditolak, data tetap:
+    [B04] Clean Code, Robert C. Martin (Teknologi, 464 hlm)
+  Hapus B06 (salah input) : true
+  Katalog (5 buku):
+    [B01] Laskar Pelangi, Andrea Hirata (Fiksi, 529 hlm)
+    [B02] Filosofi Teras, Henry Manampiring (Pengembangan Diri, 346 hlm)
+    [B03] Atomic Habits, James Clear (Pengembangan Diri, 352 hlm)
+    [B04] Clean Code, Robert C. Martin (Teknologi, 464 hlm)
+    [B05] Bumi Manusia, Pramoedya Ananta Toer (Fiksi, 535 hlm)
+
+[KF02] Kelola Data Pengguna
+  USR01 - Dina
+  USR02 - Raka Pratama
+
+[KF05] Sesuaikan Rekomendasi
+  Bobot pola interaksi diubah menjadi 0.7
+
+[KF07] Login Pengguna
+  Minta rekomendasi sebelum login:
+  Rekomendasi ditolak: silakan login terlebih dahulu.
+  Login Dina : true
+Menu Pengguna (Dina):
+  1. Kelola daftar bacaan
+  2. Catat aktivitas membaca
+  3. Lihat progres dan statistik
+  4. Minta rekomendasi buku
+  5. Logout
+
+[KF06] Kelola Daftar Bacaan
+  Preferensi genre : [Fiksi]
+  Daftar bacaan    : 2 buku (Clean Code sudah dihapus)
+
+[KF03] Catat Aktivitas Membaca
+  3 sesi membaca tersimpan
+  Sesi halaman 110 ke 90 ditolak: Data sesi membaca tidak valid
+
+[KF04] Lihat Statistik Membaca
+  Target: 40 halaman per hari, jadwal membaca pukul 20:00
+  - [B01] Laskar Pelangi, Andrea Hirata (Fiksi, 529 hlm)
+      progres 20.8% (sedang dibaca)
+  - [B02] Filosofi Teras, Henry Manampiring (Pengembangan Diri, 346 hlm)
+      progres 8.7% (sedang dibaca)
+  Frekuensi: 3 sesi | Total: 140 halaman | Durasi: 105 menit
+  Rata-rata: 46.7 halaman per sesi
+
+[KF08] Minta Rekomendasi Buku
+  1. [B05] Bumi Manusia, Pramoedya Ananta Toer (Fiksi, 535 hlm)
+  2. [B03] Atomic Habits, James Clear (Pengembangan Diri, 352 hlm)
+
+[KF02] Pantau Aktivitas Pengguna (Admin)
+  USR01  Dina          | 2 buku di daftar | 3 sesi | 140 halaman
+  USR02  Raka Pratama  | 0 buku di daftar | 0 sesi | 0 halaman
+
+=== Program selesai ===
