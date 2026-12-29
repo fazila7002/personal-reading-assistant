@@ -2,12 +2,17 @@ import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 
+// Class Akun: data dasar yang dimiliki semua akun (id, nama, password, status login).
+// ABSTRACTION: Akun adalah abstract class, tidak bisa dibuat objeknya langsung.
+// Akun menjadi class induk untuk Admin dan Pengguna (INHERITANCE).
 public abstract class Akun {
+    // ENCAPSULATION: data akun dibuat private.
     private String idAkun;
     private String nama;
     private String passwordHash;
     private boolean loginAktif;
 
+    // Constructor: menyimpan data akun, password langsung diubah jadi hash.
     public Akun(String id, String nama, String password) {
         this.idAkun = id;
         this.nama = nama;
@@ -29,6 +34,8 @@ public abstract class Akun {
         }
     }
 
+    // KF07: mencocokkan id dan password. Hasilnya true kalau benar, false kalau salah.
+    // Method login ditulis sekali di sini, lalu diwarisi Admin dan Pengguna.
     public boolean login(String id, String password) {
         loginAktif = idAkun.equals(id) && passwordHash.equals(buatHash(password));
         return loginAktif;
@@ -38,12 +45,16 @@ public abstract class Akun {
         return loginAktif;
     }
 
+    // Mengeluarkan akun dari sistem.
     public void logout() {
         loginAktif = false;
     }
 
+    // ABSTRACTION: method abstract tanpa isi.
+    // Admin dan Pengguna wajib mengisinya sendiri (dasar POLYMORPHISM).
     public abstract void tampilkanMenu();
 
+    // ENCAPSULATION: method private, hanya dipakai di dalam class Akun.
     // kata sandi tidak disimpan apa adanya, tetapi dalam bentuk hash SHA-256
     private static String buatHash(String password) {
         try {

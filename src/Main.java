@@ -3,6 +3,8 @@ import java.time.LocalTime;
 import java.util.ArrayList;
 import java.util.List;
 
+// Class Main: menjalankan skenario uji coba semua kebutuhan fungsional (KF01 sampai KF08)
+// dengan data contoh, lalu menampilkan hasilnya di terminal.
 public class Main {
 
     public static void main(String[] args) {
@@ -21,6 +23,7 @@ public class Main {
         judul("KF07", "Login Admin");
         System.out.println("  Login dengan password salah : " + admin.login("ADM01", "salah"));
         System.out.println("  Login dengan password benar : " + admin.login("ADM01", "passwordAdmin"));
+        // POLYMORPHISM: variabel bertipe Akun berisi objek Admin, jadi yang muncul menu Admin.
         Akun akun = admin;
         akun.tampilkanMenu();
 
@@ -54,6 +57,7 @@ public class Main {
         System.out.println("  Minta rekomendasi sebelum login:");
         dina.mintaRekomendasi(asisten, katalog);
         System.out.println("  Login Dina : " + dina.login("USR01", "passwordDina"));
+        // POLYMORPHISM: perintah yang sama, tapi sekarang berisi Pengguna, jadi yang muncul menu Pengguna.
         akun = dina;
         akun.tampilkanMenu();
 
